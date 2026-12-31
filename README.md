@@ -2,6 +2,10 @@
 
 This team project explores welfare schemes through bilingual search, voice interaction and eligibility rules. Check any recommendation against the current official notice. The separate [platform edition](https://github.com/priyanshubishtme/yojana-sahayak-platform) has its own development history.
 
+**Where to start**
+
+Choose one example scheme and compare the English and Hindi explanations with the cited notice. Use fictional eligibility inputs. The official department determines eligibility.
+
 **Team credits** · Saurav Singh Mehta (retrieval), Rohit Singh Rawat (design), Dishi and Akshita (frontend).
 
 [![Render Live](https://img.shields.io/badge/Render-Live%20Platform-00c58e?style=for-the-badge&logo=render)](https://yooznnnan.onrender.com/)
@@ -221,3 +225,7 @@ npm --prefix apps/web run build
 
 Developed for the **INNOVISTA Hackathon — Problem Statement 03**.  
 All official government scheme guidelines, welfare policies, and gazettes are public records of their respective ministries and state departments.
+
+## Code reuse
+
+The [MIT license](LICENSE) applies to original source code contributed by Priyanshu Bisht and participating collaborators who authorized this license. This grant excludes third-party code, artwork, media, fonts, model weights, datasets, personal documents and branding. Existing notices and attribution requirements remain in effect.
