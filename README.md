@@ -1,7 +1,8 @@
-# 🏛️ Yojana Sahayak (योजना सहायक)
+# Yojana Sahayak · INNOVISTA edition
 
-> **Bilingual, Evidence-Grounded Government Scheme Discovery & Deterministic Eligibility Platform**  
-> *Connecting Indian citizens with central and state welfare initiatives through authentic official gazettes, zero-hallucination deterministic logic, and conversational voice AI.*
+This team project explores welfare schemes through bilingual search, voice interaction and eligibility rules. Check any recommendation against the current official notice. The separate [platform edition](https://github.com/priyanshubishtme/yojana-sahayak-platform) has its own development history.
+
+**Team credits** · Saurav Singh Mehta (retrieval), Rohit Singh Rawat (design), Dishi and Akshita (frontend).
 
 [![Render Live](https://img.shields.io/badge/Render-Live%20Platform-00c58e?style=for-the-badge&logo=render)](https://yooznnnan.onrender.com/)
 [![React 19](https://img.shields.io/badge/React-19.3.1-61dafb?style=for-the-badge&logo=react)](https://react.dev/)
@@ -44,14 +45,14 @@ Citizens can inspect the exact legal clauses and ministry provenance on mobile o
 
 ---
 
-## 💡 The Core Problem & Architectural Guarantee
+## 💡 How citations work
 
 Millions of Indian citizens struggle to access welfare schemes due to scattered portals, bureaucratic jargon, and generative AI systems that **hallucinate fake eligibility rules or incorrect income ceilings**.
 
 ### The Yojana Sahayak Guarantee:
 * **The LLM never computes eligibility.** Language models are strictly used to translate, summarize, and guide citizens in natural Hindi or English.
 * **Deterministic Rules Engine:** Pure Python condition trees evaluate qualification using 3-valued Kleene logic (`ELIGIBLE`, `LIKELY_ELIGIBLE`, `NEED_INFO`).
-* **Zero-Hallucination Citations:** Every claimed benefit (such as ₹6,000/year under PM-KISAN or ₹5 Lakh under Ayushman Bharat) links directly to the official government gazette PDF.
+* **Source review.** Follow the citation and check the amount, eligibility conditions and effective date against the source PDF.
 
 ---
 
@@ -136,8 +137,8 @@ flowchart TD
 #### 1. Backend Setup
 ```bash
 # Clone the repository
-git clone https://github.com/priyanshubishtme/yooznnnan.git
-cd yooznnnan
+git clone https://github.com/priyanshubishtme/yojana-sahayak-innovista.git
+cd yojana-sahayak-innovista
 
 # Create and activate virtual environment
 python -m venv .venv
